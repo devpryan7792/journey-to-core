@@ -13,10 +13,11 @@ export const useScroll = () => {
 };
 
 export const ScrollProvider = ({ children }) => {
-  const scrollProgress = useScrollProgress();
+  const { scrollProgress, lenis } = useScrollProgress();
   const [currentCheckpoint, setCurrentCheckpoint] = useState(CHECKPOINTS[0]);
   const [localProgress, setLocalProgress] = useState(0);
   const [isMuted, setIsMuted] = useState(true); // Browsers restrict autoplay, start muted
+  const [isLocked, setIsLocked] = useState(false);
 
   useEffect(() => {
     // Find the checkpoint whose scroll range contains the current progress
@@ -35,6 +36,11 @@ export const ScrollProvider = ({ children }) => {
     
     if (foundCheckpoint.id !== currentCheckpoint.id) {
       setCurrentCheckpoint(foundCheckpoint);
+      
+      // Lock scroll for mural animation unless it's the final credits
+      if (foundCheckpoint.id !== 8) {
+        setIsLocked(true);
+      }
       
       // Sound-Triggering Logic Placeholder
       console.log(`[Sound System] Scene Transition to: ${foundCheckpoint.envKey}`);
@@ -56,13 +62,25 @@ export const ScrollProvider = ({ children }) => {
 
   }, [scrollProgress, currentCheckpoint.id]);
 
+  // Handle Lenis locking
+  useEffect(() => {
+    if (!lenis) return;
+    if (isLocked) {
+      lenis.stop();
+    } else {
+      lenis.start();
+    }
+  }, [isLocked, lenis]);
+
   const value = useMemo(() => ({
     scrollProgress,
     currentCheckpoint,
     localProgress,
     isMuted,
-    setIsMuted
-  }), [scrollProgress, currentCheckpoint, localProgress, isMuted, setIsMuted]);
+    setIsMuted,
+    isLocked,
+    setIsLocked
+  }), [scrollProgress, currentCheckpoint, localProgress, isMuted, setIsMuted, isLocked, setIsLocked]);
 
   return (
     <ScrollContext.Provider value={value}>

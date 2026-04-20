@@ -8,7 +8,7 @@ import { useScroll } from '../../context/ScrollContext';
 import { getTunnelCurve } from '../../utils/curve';
 
 export function Tunnel() {
-  const { scrollProgress } = useScroll();
+  const { scrollProgress, isLocked } = useScroll();
   const materialRef = useRef();
 
   const curve = getTunnelCurve();
@@ -138,7 +138,14 @@ export function Tunnel() {
     const dummy = new THREE.Object3D();
     dummy.position.copy(camera.position);
     dummy.lookAt(lookAtPos);
-    camera.quaternion.slerp(dummy.quaternion, 0.1);
+    
+    // The Seam: When locked, drift the camera to face the cave wall
+    if (isLocked) {
+      dummy.rotateY(-Math.PI / 2);
+    }
+    
+    // slerp creates a naturally smooth transition for both turning to the wall and back
+    camera.quaternion.slerp(dummy.quaternion, 0.05);
   });
 
   const sharedMaterialProps = {

@@ -7,6 +7,7 @@ import Lenis from 'lenis';
 
 export function useScrollProgress() {
   const [scrollProgress, setScrollProgress] = useState(0);
+  const [lenisInstance, setLenisInstance] = useState(null);
 
   useEffect(() => {
     // Initialize Lenis with optimal settings for a cinematic scroll
@@ -21,6 +22,7 @@ export function useScrollProgress() {
       touchMultiplier: 2,
       infinite: false,
     });
+    setLenisInstance(lenis);
 
     let animationFrameId;
 
@@ -54,9 +56,10 @@ export function useScrollProgress() {
     return () => {
       window.removeEventListener('resize', handleResize);
       lenis.destroy();
+      setLenisInstance(null);
       cancelAnimationFrame(animationFrameId);
     };
   }, []);
 
-  return scrollProgress;
+  return { scrollProgress, lenis: lenisInstance };
 }
