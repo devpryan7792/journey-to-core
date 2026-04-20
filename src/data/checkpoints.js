@@ -14,7 +14,7 @@ export const CHECKPOINTS = [
       illustration: "/images/picture_1.webp",
       label: "Prologue · Hamburg, Germany · 1863",
       title: "A Boy & A Book",
-      body: "A hushed room. Dust in lamplight. Rain on cobblestones outside. A boy turns the worn pages of an old green book with a picture of a volcano on the cover. He does not yet know that the book is true. Every great descent begins with a story heard in stillness."
+      body: "Within the hushed confines of a lamplit study, the relentless patter of rain against cobblestone provides the solitary accompaniment to a profound revelation. A youth turns the brittle, time-worn pages of an emerald-bound tome, its cover embossed with the stark silhouette of a dormant caldera. He remains entirely ignorant of the harrowing verity contained within its folios. For indeed, every descent into the unfathomable abyss is precipitated by a narrative conceived in profound stillness."
     }
   },
   {
@@ -32,7 +32,7 @@ export const CHECKPOINTS = [
       illustration: "/images/picture_2.jpg",
       label: "Chapter I · Hamburg · Professor Lidenbrock's Study",
       title: "The Runic Manuscript",
-      body: "Professor Lidenbrock tears open an ancient Icelandic saga and a scrap of parchment falls out. On it: runic script in a dead hand. His nephew Axel watches as the Professor decodes it letter by letter until the message is clear:\n\n\"Descend into the crater of Yocul of Sneffels, which the shadow of Scartaris touches before the calends of July, bold traveller, and you will reach the centre of the earth. I have done this. — Arne Saknussemm\"\n\nThe Professor slammed his hand on the desk. \"We leave for Iceland in the morning.\""
+      body: "Upon violently unsealing a venerated Icelandic saga, Professor Lidenbrock dislodged a fragile fragment of parchment. Inscribed upon it was a runic cipher, undeniably the work of a hand long deceased. As I observed, the Professor meticulously dismantled the cryptography, exposing a directive of unparalleled audacity:\n\n\"Descend into the crater of Yocul of Sneffels, which the shadow of Scartaris touches before the calends of July, bold traveller, and you will reach the centre of the earth. I have done this. — Arne Saknussemm\"\n\nWith a concussive strike upon his mahogany desk, his proclamation was absolute: \"We depart for Iceland at first light.\""
     }
   },
   {
@@ -50,7 +50,7 @@ export const CHECKPOINTS = [
       illustration: "/images/picture3.jpg",
       label: "Chapter XIV · Snæfellsjökull, Iceland",
       title: "The Shadow of Scartaris",
-      body: "They have crossed the sea. They stand at the rim of an extinct volcano on the edge of the world — the great glacier Snæfellsjökull, its crater ringed with snow. Three dark chimneys descend into its floor. The Professor watches the sun. Watches the shadow of the Scartaris peak move across the crater rim. Slowly. Then the shadow falls on the center chimney.\n\n\"That one,\" he said. \"That is Saknussemm's road.\"\n\nAxel looked at the sky one last time. He counted the clouds. Then he followed."
+      body: "Having traversed the tempestuous sea, we stood upon the precipice of an extinct leviathan—the formidable glacier Snæfellsjökull, its desolate crater wreathed in eternal frost. Three cavernous chimneys plunged into the subterranean gloom. The Professor, an immovable sentinel, tracked the celestial arc. Imperceptibly, the shadow of the Scartaris peak crept across the jagged rim, eventually asserting its tenebrous authority over the central abyss.\n\n\"That one,\" he murmured with chilling certainty. \"That is Saknussemm's inexorable road.\"\n\nI cast a final, desperate gaze toward the heavens, meticulously enumerating the drifting clouds. Resigning myself to the subterranean dark, I followed."
     }
   },
   {
@@ -68,7 +68,7 @@ export const CHECKPOINTS = [
       illustration: "/images/picture_4.jpg",
       label: "Chapter XVII · Underground · −30 km",
       title: "The Whispering Gallery",
-      body: "The walls are granite, flecked with crystal that catches their torchlight and throws it back in cold emerald and sapphire. The air is warm and perfectly still. Water drips somewhere — the sound travels enormous distances, arriving changed, like a whisper from a different century.\n\nAxel became separated in a side passage. Lost in total darkness, he whispered his uncle's name. His voice returned from every direction simultaneously — from ahead, from behind, from the walls themselves.\n\nThe rock is not silent. It speaks in echoes."
+      body: "The subterranean architecture is composed of unyielding granite, profusely veined with crystalline structures that refract our meager torchlight into a cold, prismatic spectacle of emerald and sapphire. The subterranean atmosphere is remarkably temperate, yet gripped by a pervasive, suffocating silence. The distant resonance of dripping water traverses the vast void, arriving distorted—a spectral whisper echoing from an epoch long past.\n\nInadvertently severed from my companions within a labyrinthine offshoot, enveloped in absolute, impenetrable darkness, I dared to articulate my uncle's name. The utterance rebounded with terrifying simultaneity from all coordinates—from the abyss ahead, the void behind, and the very lithic faces themselves.\n\nThe stone is far from mute; it converses in a language of perpetual echoes."
     }
   },
   {
@@ -86,7 +86,7 @@ export const CHECKPOINTS = [
       illustration: "/images/picture_5.webp",
       label: "Chapter XXVII · The Lidenbrock Sea · −60 km",
       title: "An Ocean Under the World",
-      body: "The tunnel ended. There was no wall — only absence. Before them stretched a sea.\n\nNot a lake. A sea. With waves. With surf breaking on a dark shore. A sea lit by something above — not sun, not moon, but a diffuse electrical aurora from the cave ceiling hundreds of metres above, that made the water glow like pewter from beneath.\n\n\"An inland sea,\" murmured the Professor, in a voice unlike his usual voice. \"Perhaps the only one in the world.\"\n\nThey built a raft from fossil timber and sailed into it. There was no opposite shore visible. There may not have been one."
+      body: "The oppressive constraints of the tunnel abruptly yielded to an expanse of sheer, unfathomable absence. Before us expanded an aquatic void of terrifying magnitude.\n\nThis was no mere subterranean aquifer, but a veritable ocean, characterized by restless undulations and surf violently colliding against a lightless, primordial shore. Its illumination was derived not from celestial bodies, but from a pervasive, diffused electrical aurora suspended from a vaulting cavern roof hundreds of meters above, casting an ominous, pewter-like pallor over the churning waters.\n\n\"An inland sea,\" my uncle intoned, his voice devoid of its customary academic bravado. \"Conceivably the solitary aquatic expanse of its kind within the terrestrial sphere.\"\n\nWe hastily constructed a raft from petrified arboreal remains and launched into the abyss. No opposing shoreline was discernible; indeed, empirical evidence suggested such a boundary might not exist."
     }
   },
   {
@@ -104,7 +104,7 @@ export const CHECKPOINTS = [
       illustration: "/images/picture_6.jpg",
       label: "Chapter XXXII · Prehistoric Shore · −80 km",
       title: "The Living Deep",
-      body: "Two titans rose from the black water.\n\nOne: a serpentine neck thirty feet long, a plesiosaur from the Jurassic, thought extinct for two hundred million years. The other: an ichthyosaur the length of a frigate, armored in dark scale. They did not notice the raft. They were too busy trying to kill each other.\n\nThe sea boiled around them. Then the storm came — lightning without pause, thunder so deep it shook the cave ceiling. When it ended, they washed ashore on a petrified forest of forty-foot mushrooms. In the half-light, something moved between the stalks. Something tall. Something herding.\n\nAxel wrote in his journal: \"I believe we have gone back in time.\""
+      body: "From the Stygian depths, two titanic entities breached the surface with cataclysmic force.\n\nThe first possessed a serpentine neck extending thirty feet—a plesiosaur from the Jurassic epoch, universally presumed extinct for two hundred million years. Its adversary, an ichthyosaur of frigate-like proportions, was encased in formidable, dark scales. Utterly oblivious to our fragile vessel, they were consumed entirely by a primeval imperative to annihilate one another.\n\nThe resultant turbulence transformed the sea into a boiling cauldron. Subsequently, a tempest of terrifying ferocity descended—a relentless barrage of subterranean lightning accompanied by thunder so profound it threatened to fracture the very bedrock above. When the cataclysm abated, we were violently deposited upon a shore dominated by a petrified forest of monolithic fungi. Within that crepuscular gloom, colossal, herding entities navigated between the stalks.\n\nI recorded a singular, chilling hypothesis in my journal: \"It is my profound conviction that we have traversed backward through the continuum of time.\""
     }
   },
   {
@@ -122,7 +122,7 @@ export const CHECKPOINTS = [
       illustration: "/images/picture_7.webp",
       label: "Chapter XLIII · Volcanic Shaft · Ascending",
       title: "The Way Is Up",
-      body: "The passage ended in solid granite. Saknussemm's route was blocked. There was no way forward.\n\nThe Professor planted a charge of gun-cotton against the wall. They retreated.\n\nThe explosion was beyond anything they had imagined. The rock did not crack — it ceased. The sea floor split, and boiling water seized their raft with a force that made the preceding journey feel like stillness. They were no longer moving through the earth.\n\nThe earth was moving them.\n\nUp. At a speed that made speech impossible, that made thought impossible. They were a cork in a bottle, and someone had finally opened it."
+      body: "Our trajectory culminated against an impenetrable granite facade. Saknussemm's prescribed route was violently obstructed; forward progress was rendered a physical impossibility.\n\nResorting to drastic measures, the Professor strategically detonated a substantial charge of gun-cotton against the lithic barrier, necessitating a hasty retreat to our vessel.\n\nThe ensuing detonation transcended any anticipated metric of destructive force. The rock did not merely fracture; it was annihilated from existence. The oceanic floor suffered a catastrophic schism, and an upwelling of superheated water seized our raft with an agonizing violence that relegated our previous descent to mere stillness. We were no longer navigating through the earth's interior.\n\nThe terrestrial sphere itself was aggressively expelling us.\n\nUpward. At a velocity that obliterated the capacity for vocalization and paralyzed cognitive function. We were a fragile cork confined within a planetary vessel, and some unfathomable entity had irrevocably uncorked the abyss."
     }
   },
   {
@@ -140,7 +140,7 @@ export const CHECKPOINTS = [
       illustration: "/images/picture_8.jpg",
       label: "Chapter XLV · Stromboli, Italy · Mediterranean Sea",
       title: "Ejected from the Earth",
-      body: "They came out in fire and daylight.\n\nStromboli erupted them onto its black shores like an afterthought — three men and a raft, trailing smoke, landing in the blinding blue of a Mediterranean afternoon. Italian fishermen dragged them to shore, crossing themselves.\n\nThey had entered the earth in Iceland on the 29th of June. They emerged in Italy on the 9th of September. 87 days. Roughly 3,900 kilometers of real distance, through the interior of the planet.\n\n\"We have not failed,\" said the Professor, looking at the sky with an expression Axel had never seen on his face before — something close to wonder. \"We have simply returned.\""
+      body: "Our violent emergence was heralded by an eruption of blinding incandescence and an assault of intolerable daylight.\n\nStromboli violently expelled us onto its obsidian shores as an afterthought of its seismic fury—three battered individuals and the remnants of a raft, enveloped in acrid smoke, deposited into the searing azure of a Mediterranean afternoon. Indigenous fishermen, fervently making the sign of the cross, dragged our incapacitated forms onto the sand.\n\nWe had breached the earth's crust in Iceland on the 29th of June. We achieved our chaotic resurrection in Italy on the 9th of September. Eighty-seven days. Approximately 3,900 kilometers of tangible spatial traverse, entirely encapsulated within the planetary interior.\n\n\"We have not succumbed to failure,\" the Professor articulated, directing his gaze toward the firmament with an expression I had never before witnessed upon his countenance—a profound, unadulterated manifestation of wonder. \"We have simply orchestrated our return.\""
     }
   },
   {
